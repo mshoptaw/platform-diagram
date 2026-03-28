@@ -1,0 +1,100 @@
+<!--
+  panel-roadmap.html — "Roadmap" tab
+
+  Purpose: The phased delivery plan — timeline, scope per phase, estimates.
+  Three columns: Phase 0 (foundation) → Phase 1 (core) → Phase 2+ (scale)
+
+  TEMPLATE: replace all bullet points, dates, and owner names with
+  customer-specific content. Keep the 3-column wave-grid structure.
+
+  Note: "wave-*" in CSS class names is structural — the displayed labels
+  use whatever terminology you set (Phase, Wave, Sprint, etc.)
+-->
+
+  <!-- ROADMAP TAB -->
+  <div class="panel" id="panel-roadmap">
+    <div class="narrative-beat">TEMPLATE: roadmap narrative — frame the timeline, set expectations for phasing, and connect each phase to business outcomes.</div>
+    <div class="roadmap-layout">
+
+      <!-- Phase timeline — 3 columns -->
+      <div class="wave-grid">
+
+        <div class="wave-card" data-wave="1">
+          <div class="wave-header">
+            <div class="wave-label w1">Phase 0</div>
+            <div class="wave-title">TEMPLATE: date</div>
+          </div>
+          <ul class="wave-items">
+            <li><strong>TEMPLATE: first deliverable</strong> — describe the first thing going live</li>
+            <li><strong>TEMPLATE: second deliverable</strong> — describe the second proof point</li>
+            <li>Existing platform stable and operational</li>
+            <li>Internal champions identified and engaged</li>
+          </ul>
+          <div class="wave-value">TEMPLATE: Phase 0 value statement</div>
+        </div>
+
+        <div class="wave-card" data-wave="2">
+          <div class="wave-header">
+            <div class="wave-label w2">Phase 1</div>
+            <div class="wave-title">TEMPLATE: date</div>
+          </div>
+          <ul class="wave-items">
+            <li><strong>Agent Desktop</strong> — unified workspace replaces legacy tools (CTI)</li>
+            <li><strong>Core omnichannel</strong> — voice, chat, email routing into ServiceNow cases</li>
+            <li><strong>Knowledge foundation</strong> — unified KB for agents and AI</li>
+            <li>Self-service portal launched</li>
+          </ul>
+          <div class="wave-value">TEMPLATE: Phase 1 value statement</div>
+        </div>
+
+        <div class="wave-card" data-wave="3">
+          <div class="wave-header">
+            <div class="wave-label w3">Phase 2+</div>
+            <div class="wave-title">TEMPLATE: date</div>
+          </div>
+          <ul class="wave-items">
+            <li><strong>Expanded omnichannel</strong> — mobile, proactive outreach</li>
+            <li><strong>Agentic AI maturity</strong> — higher automation, complex resolution</li>
+            <li>Back office integration — <span class="tbd-badge">Scope TBD</span></li>
+            <li>Full value realization in progress</li>
+          </ul>
+          <div class="wave-value">TEMPLATE: Phase 2+ value statement</div>
+        </div>
+
+      </div><!-- /wave-grid -->
+
+      <!-- Estimate cards — placeholder until ROM and licensing land -->
+      <div class="roadmap-estimates">
+
+        <div class="estimate-card">
+          <h4>Services — Rough Order of Magnitude</h4>
+          <p>TEMPLATE: describe the implementation services scope for Phase 1.</p>
+          <div class="estimate-row">
+            <span class="e-label">Year 1 implementation services</span>
+            <span class="e-value"><span class="tbd-badge">TBD</span></span>
+          </div>
+          <div class="estimate-row">
+            <span class="e-label">Ongoing support (Year 2+)</span>
+            <span class="e-value"><span class="tbd-badge">TBD</span></span>
+          </div>
+          <div class="estimate-owner">Owner: TEMPLATE: name</div>
+        </div>
+
+        <div class="estimate-card">
+          <h4>Software Licensing — Year 1 Estimate</h4>
+          <p>TEMPLATE: describe the licensing scope — which products, how many seats.</p>
+          <div class="estimate-row">
+            <span class="e-label">Year 1 platform licensing</span>
+            <span class="e-value"><span class="tbd-badge">TBD</span></span>
+          </div>
+          <div class="estimate-row">
+            <span class="e-label">Now Assist / GenAI consumption</span>
+            <span class="e-value"><span class="tbd-badge">TBD</span></span>
+          </div>
+          <div class="estimate-owner">Owner: TEMPLATE: name</div>
+        </div>
+
+      </div><!-- /roadmap-estimates -->
+
+    </div>
+  </div>

@@ -1,0 +1,47 @@
+<!-- ── JOURNEYS PANEL ──────────────────────────────────────────────────────
+     Customer journey walk-through — architecture diagram (left) + step panel (right).
+     Diagram is rendered from PLATFORM_CARDS by renderJourneyDiagram() in render.js.
+     Step panel is driven by JOURNEYS config in cards.js via loadJourney() in render.js.
+     ─────────────────────────────────────────────────────────────────────── -->
+<div class="panel" id="panel-journeys">
+
+  <!-- Header bar: title + journey selector + export -->
+  <div class="journey-tab-header">
+    <div class="journey-tab-title-block">
+      <div class="journey-tab-title">Customer Journeys</div>
+      <div class="journey-tab-sub">Walk through the architecture step by step</div>
+    </div>
+    <div class="journey-tab-controls">
+      <div id="journey-selector" class="journey-selector"></div>
+      <button class="export-btn" id="journey-export-btn"
+              onclick="exportJourneyView()"
+              title="Export current journey as 1920×1080 PNG">↓ PNG</button>
+    </div>
+  </div>
+
+  <!-- Two-panel main area -->
+  <div class="journey-main" id="journey-main">
+
+    <!-- Left: architecture diagram (populated by renderJourneyDiagram) -->
+    <div class="journey-diagram-area" id="journey-diagram">
+      <div class="journey-idle-hint" id="journey-idle-hint">
+        Select a journey above to walk through the architecture.
+      </div>
+    </div>
+
+    <!-- Right: step panel -->
+    <div class="journey-step-panel">
+      <div class="journey-step-header hidden" id="journey-step-header">
+        <div class="journey-step-name" id="journey-step-name"></div>
+        <div class="journey-step-context" id="journey-step-context"></div>
+      </div>
+      <div class="journey-step-list" id="journey-step-list"></div>
+      <div class="journey-step-controls hidden" id="journey-step-controls">
+        <button class="jctrl-btn" id="journey-btn-prev" onclick="journeyStepBy(-1)">← Prev</button>
+        <div class="journey-step-counter" id="journey-step-counter"></div>
+        <button class="jctrl-btn primary" id="journey-btn-next" onclick="journeyStepBy(1)">Next →</button>
+      </div>
+    </div>
+
+  </div>
+</div><!-- /panel-journeys -->

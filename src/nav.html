@@ -1,0 +1,17 @@
+<!--
+  nav.html — Tab navigation bar
+
+  Tab order mirrors the narrative arc:
+    Today  →  Vision  →  Journeys  →  Roadmap  →  Value
+  (where we are) (the what) (see it work) (the how) (the return)
+
+  To add a tab: add a <div class="tab"> here AND create the matching
+  panel in src/panels/panel-<name>.html, then add it to build.sh.
+-->
+<nav>
+  <div class="tab active" onclick="switchTab('today', this)">Today<div class="tab-sub">Where you are</div></div>
+  <div class="tab" onclick="switchTab('vision', this)">Vision — Architecture<div class="tab-sub">What becomes possible</div></div>
+  <div class="tab" onclick="switchTab('journeys', this)">Journeys<div class="tab-sub">See it in action</div></div>
+  <div class="tab" onclick="switchTab('roadmap', this)">Roadmap<div class="tab-sub">How we get there</div></div>
+  <div class="tab" onclick="switchTab('value', this)">Value<div class="tab-sub">What it returns</div></div>
+</nav>
